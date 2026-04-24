@@ -29,5 +29,11 @@ public class MainActivity extends AppCompatActivity {
 
         AnimationDrawable animation = (AnimationDrawable) img1.getBackground();
         animation.start();
+
+        ImageView img2 = findViewById(R.id.img2);
+        img2.setBackgroundResource(R.drawable.my_animation);
+
+        AnimationDrawable my_animation = (AnimationDrawable) img2.getBackground();
+        my_animation.start();
     }
 }
